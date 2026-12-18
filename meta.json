@@ -1,0 +1,11 @@
+{
+  "collectedAt": "2026-12-18T21:52:11.453Z",
+  "files": 2310,
+  "reused": 4158,
+  "failures": 0,
+  "usage": {
+    "date": "Fri Dec 18 2026",
+    "calls": 2341,
+    "limit": 10000
+  }
+}
